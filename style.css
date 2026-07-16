@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: burlywood;
+    height: 100vh;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80%;
+    text-align: center;
+    
+}
+nav{
+    width: 100%;
+    background-color: maroon;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    color: white;
+    padding: 20px 40px;
+    height: 60px;
+}
+
+/*nav h1{
+    background-image: linear-gradient(maroon, burlywood, white);
+}
+*/
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    list-style: none;
+    color: white;
+    gap: 50px;
+}
+
+
+nav ul a:hover{
+    color: white;
+    font-size: 20px;
+    transition:all 0.3s ease-in-out;
+}
+div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+div button{
+    background-color: burlywood;
+    border-radius: 20px;
+    color: black;
+    padding: 10px;
+}
+
+div button:hover{
+    background-color: red;
+    color: white;
+   /* font-size: 1rem;*/
+    transition:all 0.3s ease-in-out;
+    
+}
+
+
+li a{
+    text-decoration: none;
+    color: white;
+}
+
+.menu-btn{
+    display: none;
+}
+
+
+
+.logo{
+    display: block;
+    text-decoration: none;
+    
+}
+
+.logo img{
+  height: auto;
+   width: 100px; /*keeps aspect ratio*/
+    cursor:grab;
+    display: block;
+    padding: 10px;
+}
+
+.menu-btn{
+    background-color: burlywood;
+    border-radius: 20px;
+    color: black;
+    padding: 10px;
+}
+
+.menu-btn:hover{
+    background-color: red;
+    color: white;
+    font-size: 1rem;
+    transition:all 0.3s ease-in-out;
+    
+}
+
+
+
+/*media queries*/
+
+
+@media (max-width:768px){
+nav ul{
+    display: none;
+}
+div{
+    display: none;
+}
+
+.menu-btn{
+    display: block;
+}
+}
+
+
+
+
+/* 1 - 768px 
+769 - 1024 
+1025 - 1440 
+1441 =>  */
